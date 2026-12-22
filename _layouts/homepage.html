@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="{{ site.lang | default: "en-US" }}">
   <head>
-    <title>{{ site.title }} | {{site.affiliation}}</title>
+    <title>{{ site.title }}{% if site.affiliation %} | {{ site.affiliation }}{% endif %}</title>
 
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -42,7 +42,7 @@
       <header>
         
         {% if site.avatar %}
-        <a class="image avatar"><img src="{{ site.avatar }}" alt="avatar" /></a>
+        <a class="image avatar"><img src="{{ site.avatar }}" alt="{{ site.title }}" /></a>
         {% endif %}
 
         <h1>{{ site.title }}</h1>
@@ -60,12 +60,12 @@
         <br>
         {% endif %}
         {% if site.email %}
-        <email>{{ site.email }}</email>
+        <a href="mailto:{{ site.email }}">{{ site.email }}</a>
         {% endif %}
 
         <br>
         <br>
-        <div class="social-icons">
+        <div class="profile-links">
         {% if site.google_scholar %}
         <a href="{{ site.google_scholar }}">
           <i class="ai ai-google-scholar"></i>
@@ -73,14 +73,14 @@
         {% endif %}
 
         {% if site.cv_link %}
-        <a href="{{ site.cv_link }}">
-          <i class="ai ai-cv"></i>
+        <a aria-label="CV" href="{{ site.cv_link }}">
+          CV
         </a>
         {% endif %}
 
         {% if site.github_link %}
-        <a href="{{ site.github_link }}">
-          <i class="fab fa-github"></i>
+        <a aria-label="GitHub" href="{{ site.github_link }}">
+          GitHub
         </a>
         {% endif %}
 
