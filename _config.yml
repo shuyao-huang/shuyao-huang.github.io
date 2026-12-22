@@ -3,8 +3,8 @@ position: Master's Student
 affiliation: UNSW Sydney
 affiliation_link: https://www.unsw.edu.au/
 email: shuyaoh90@gmail.com
-# avatar: /assets/img/profile.jpg
-# cv_link: /assets/files/cv.pdf
+avatar: /assets/img/profile.jpg
+cv_link: /assets/files/cv.pdf
 lang: en
 description: Shuyao Huang, a master's student at UNSW Sydney interested in multimodal learning, large language models, and machine learning.
 canonical: https://shuyao-huang.github.io/
@@ -17,6 +17,7 @@ auto_dark_mode: false
 font: Serif
 
 exclude:
+  - assets/img/IMG_7158.JPG
   - Gemfile
   - Gemfile.lock
   - README*.md
