@@ -62,6 +62,10 @@
         {% if site.email %}
         <a href="mailto:{{ site.email }}">{{ site.email }}</a>
         {% endif %}
+        {% if site.student_email %}
+        <br>
+        <a class="student-email" href="mailto:{{ site.student_email }}">{{ site.student_email }}</a>
+        {% endif %}
 
         <br>
         <br>
