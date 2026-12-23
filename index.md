@@ -4,15 +4,25 @@ layout: homepage
 
 ## About Me
 
-I am currently pursuing a Master of Information Technology at the University of New South Wales (UNSW Sydney), with a focus on Artificial Intelligence and Data Science. Previously, I received my bachelor's degree in Finance from Dongbei University of Finance and Economics in 2024.
+I am a master’s student in Information Technology at the University of New South Wales (UNSW Sydney), with a focus on artificial intelligence and data science. I received my bachelor’s degree in Finance from Dongbei University of Finance and Economics in 2024.
 
-My research interests lie broadly in multimodal learning and large language models. I am particularly interested in how AI systems learn from, integrate, and reason across multiple modalities.
+I am currently a Research Assistant at the School of Computing, Macquarie University, working on trustworthy multimodal sentiment analysis.
+
+My research interests lie broadly in multimodal learning, trustworthy AI, and large language models.
 
 ## Research Interests
 
 - Multimodal Learning
 - Large Language Models
 - Machine Learning
+
+## Research Experience
+
+**Research Assistant** · Dec 2026 – Present<br>
+School of Computing, Macquarie University<br>
+Research topic: Trustworthy Multimodal Sentiment Analysis<br>
+Supervisor: Dr. Xiaohan Yu<br>
+Co-supervisors: Dr. Xianxun Zhu and Dr. Hui Chen
 
 ## Education
 
